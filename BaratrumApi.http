@@ -1,0 +1,22 @@
+﻿@BaratrumApi_HostAddress = http://localhost:5239
+
+GET {{BaratrumApi_HostAddress}}/api/passengers
+Accept: application/json
+
+###
+
+POST {{BaratrumApi_HostAddress}}/api/passengers
+Content-Type: application/json
+
+{
+  "passengerName": "Тимофій",
+  "email": "test@gmail.com",
+  "phoneNumber": "+380991112233",
+  "rating": 5,
+  "password": "12345"
+}
+
+###
+
+GET {{BaratrumApi_HostAddress}}/api/passengers/1
+Accept: application/json
